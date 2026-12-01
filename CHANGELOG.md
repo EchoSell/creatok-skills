@@ -3,6 +3,12 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.20 — 2026-12-01
+
+- Showcase commands retain TikTok rejection details when available, distinguish partial success, and return a failed status and exit code 1 when every product is rejected.
+
+- TikTok publishing now tells you when a request was never submitted and when to check the original idempotency key for a job. Submit and status commands forward your operation ID to CreatOK for troubleshooting.
+
 ## 1.2.19 — 2026-11-27
 
 - Refresh a connected TikTok account’s Showcase or shop products with `creatok publish product sync`. Use the returned tracking ID with `creatok publish product sync-status` to check when the refresh is complete.
