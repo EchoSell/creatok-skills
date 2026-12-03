@@ -3,6 +3,11 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.21 — 2026-12-03
+
+- CLI updates no longer block your work when a new version is available or the update check is unavailable.
+- The CLI now updates in the background by default when installation permissions allow. You can choose notification-only mode or turn off background updates.
+
 ## 1.2.20 — 2026-12-01
 
 - Showcase commands retain TikTok rejection details when available, distinguish partial success, and return a failed status and exit code 1 when every product is rejected.
