@@ -3,6 +3,12 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.23 — 2026-12-05
+
+- Replace people, products, clothing, objects, or scenes in a reference video with the new element replacement skill.
+- The new skill uses video analysis and reference images to prepare a replacement prompt and video generation. The previous character swap skill is retired; existing local copies are backed up during skill installation.
+- Video generation now supports compatible models' edit mode and reference audio.
+
 ## 1.2.22 — 2026-12-03
 
 - CLI updates no longer block your work when a new version is available or the update check is unavailable.
