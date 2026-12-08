@@ -3,6 +3,11 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.24 — 2026-12-08
+
+- Discover trending TikTok videos and photo posts, filter results, and look up post details with the new Research commands and skill.
+- Review results in a Markdown table with the effective filters, page number, and daily Research allowance when available.
+
 ## 1.2.23 — 2026-12-05
 
 - Replace people, products, clothing, objects, or scenes in a reference video with the new element replacement skill.
