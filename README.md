@@ -2,11 +2,16 @@
 
 AI Agent skills for TikTok creators, sellers, and operators:
 
+- **research** trending TikTok videos and photo posts
 - **analyze** TikTok videos (script, storyboard, conversion logic)
 - **recreate** a reference video for your own product
 - **generate** TikTok videos
 - **generate** AI images
 - **create digital humans** (avatars) and use them in identity-preserving videos
+- **create product photo carousels** and adapt reference carousels
+- **edit and enhance videos** by replacing elements, removing subtitles or watermarks, and upscaling
+- **upscale images** and manage media assets
+- **publish to TikTok** and analyze authorized TikTok Shop performance
 
 The skills are a thin layer over the **`creatok` CLI**, which handles all API
 interaction (auth, upload, generation, polling, artifacts). You install the CLI,
@@ -76,6 +81,12 @@ a browser, use `creatok auth login --no-browser` and follow the prompts.
 
 Just say things like these to your agent:
 
+Find trending TikTok content:
+
+```text
+Find trending TikTok videos about skincare and show me the results.
+```
+
 Analyze a TikTok video:
 
 ```text
@@ -106,6 +117,46 @@ Create and use a digital human (avatar):
 Create a digital human from these photos, then use it in a talking product video
 ```
 
+Create a product photo carousel:
+
+```text
+Turn these product photos into a shoppable carousel for my skincare product.
+```
+
+Replace an element in a video:
+
+```text
+Replace the product in this video with the product in my reference images.
+```
+
+Remove subtitles or a watermark, or upscale a video:
+
+```text
+Remove the burned-in subtitles from this video and upscale the result.
+```
+
+```text
+Remove the watermark from this video.
+```
+
+Upscale an image or manage assets:
+
+```text
+Upscale this product image and save it to my asset library.
+```
+
+Publish to TikTok:
+
+```text
+Help me publish this video to my connected TikTok account.
+```
+
+Analyze TikTok Shop performance:
+
+```text
+Analyze my TikTok Shop sales and top-performing products for the last 30 days.
+```
+
 Check an existing generation task:
 
 ```text
@@ -114,11 +165,18 @@ Check this video generation task for me: task_xxx
 
 ## What these skills are good for
 
+- discovering trending TikTok videos and photo posts
 - analyzing selling videos and breaking down viral scripts
 - recreating competitor or reference videos for your own product
 - generating a final video from an approved script or brief
 - generating AI images for marketing, social media, or creative projects
 - creating digital humans (avatars) for identity-preserving talking videos
+- creating shoppable product carousels and adapting reference carousels
+- replacing people, products, clothing, objects, or scenes in a video
+- removing burned-in subtitles or watermarks and upscaling videos
+- upscaling images and organizing media assets
+- publishing videos and photos to connected TikTok accounts
+- reviewing authorized TikTok Shop sales, products, videos, and other performance data
 - recovering an interrupted generation task without starting over
 
 ## FAQ
