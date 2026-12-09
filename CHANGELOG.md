@@ -3,6 +3,10 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.25 — 2026-12-09
+
+- TikTok Shop video and photo publishing now supports CET, EET, WET, and AZOT timezones.
+
 ## 1.2.24 — 2026-12-08
 
 - Discover trending TikTok videos and photo posts, filter results, and look up post details with the new Research commands and skill.
