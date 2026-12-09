@@ -3,6 +3,11 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.26 — 2026-12-09
+
+- Fix background updates so newly discovered CLI releases start installing automatically when auto-update is enabled.
+- Show the latest background update result and indicate when an update check uses cached information.
+
 ## 1.2.25 — 2026-12-09
 
 - TikTok Shop video and photo publishing now supports CET, EET, WET, and AZOT timezones.
