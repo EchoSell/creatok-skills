@@ -3,6 +3,12 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.28 — 2026-12-11
+
+- Review pricing and approve image and video generation or processing in interactive cards on compatible agents; other agents can continue using text-based workflows.
+- Separate images into editable layers with the image generation skill.
+- Reopen task cards faster with cached card resources and service information.
+
 ## 1.2.26 — 2026-12-09
 
 - Fix background updates so newly discovered CLI releases start installing automatically when auto-update is enabled.
