@@ -3,6 +3,11 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.31 — 2026-12-14
+
+- Fix analysis of uploaded videos to work with the updated content analysis service.
+- Allow content analysis to accept a video object key.
+
 ## 1.2.30 — 2026-12-14
 
 - Show the workspace name, ID, and owner email in account information.
