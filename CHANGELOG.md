@@ -3,6 +3,10 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.30 — 2026-12-14
+
+- Show the workspace name, ID, and owner email in account information.
+
 ## 1.2.28 — 2026-12-11
 
 - Review pricing and approve image and video generation or processing in interactive cards on compatible agents; other agents can continue using text-based workflows.
