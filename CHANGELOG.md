@@ -3,6 +3,10 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.32 — 2026-12-15
+
+- Generate images with transparent backgrounds on supported models by setting `"transparent_background": true` when estimating the cost and generating the image.
+
 ## 1.2.31 — 2026-12-14
 
 - Fix analysis of uploaded videos to work with the updated content analysis service.
