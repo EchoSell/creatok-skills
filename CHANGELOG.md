@@ -3,6 +3,11 @@
 Changes in stable releases of CreatOK CLI and its bundled Skills. Dates for
 historical versions reflect their tagged commits and may differ from publication dates.
 
+## 1.2.33 — 2026-12-16
+
+- Choose the same avatars as in the web app and use their portraits and optional voices in compatible videos.
+- Create avatars from one portrait and an optional voice sample. Legacy groups are not avatar profiles. Use the new profile directly without registering it.
+
 ## 1.2.32 — 2026-12-15
 
 - Generate images with transparent backgrounds on supported models by setting `"transparent_background": true` when estimating the cost and generating the image.
